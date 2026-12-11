@@ -9,3 +9,22 @@ main{width:min(1120px,94%);margin:0 auto}.hero{text-align:center;padding:57px 0 
 @media(max-width:760px){.topbar{height:auto;min-height:62px;margin:10px;padding:14px;flex-wrap:wrap}.main-nav{order:3;width:100%;gap:17px;justify-content:center}.main-nav a,.main-nav button{font-size:11px}.top-actions{margin-left:auto}.hero{padding-top:42px}.apps-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.app-tile{height:76px;font-size:18px}.bottom-links{margin-top:55px}.games-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.settings-panel{right:10px;top:110px}}
 
 .unitygames{background:#222!important}.unityeditor{background:#25252b!important}.robloxstudio{background:#30323a!important}.creator-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.creator-links a{padding:16px;border-radius:12px;background:rgba(37,49,68,.72);border:1px solid rgba(255,255,255,.14);font-weight:800}.creator-links a span{display:block;margin-top:6px;color:var(--muted);font-size:12px;font-weight:400}.creator-links a:hover{background:rgba(37,49,68,.95)}
+
+/* App and service icons */
+.app-logo{width:38px;height:38px;object-fit:contain;border-radius:9px;background:rgba(255,255,255,.94);padding:4px;flex:0 0 auto}
+.app-logo-large{width:42px;height:42px;padding:5px}
+.app-tile b{font-size:15px;line-height:1.15}
+.dashboard-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#7787a5;font-size:24px;font-weight:900}
+.mini-logo{width:24px;height:24px;object-fit:contain;border-radius:6px;background:#fff;padding:3px}
+.top-actions a{display:grid;place-items:center}
+.search-wrap{gap:10px;align-items:center}
+.search-wrap input{flex:1;min-width:0}
+.search-submit{height:62px;padding:0 22px;border:0;border-radius:6px;background:#30354c;color:#fff;font-weight:800;cursor:pointer}
+.search-submit:hover{filter:brightness(1.18)}
+.external-game-icon{width:100%;aspect-ratio:1;display:grid;place-items:center;border-radius:8px;background:rgba(255,255,255,.1);font-size:48px}
+.game-source{display:inline-block;margin:0 2px 3px;color:#d2dce8;font-size:10px}
+.no-games{grid-column:1/-1;text-align:center;padding:28px;color:var(--muted)}
+.source-note{margin-top:16px;color:var(--muted);font-size:12px}
+.source-note a{text-decoration:underline;color:#fff}
+.game:focus-visible,.app-tile:focus-visible,.search-submit:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:760px){.search-wrap{flex-wrap:wrap}.search-wrap input{width:100%;flex-basis:100%}.search-submit{width:100%;height:48px}.app-logo{width:32px;height:32px}.app-tile b{font-size:14px}}
