@@ -1,130 +1,191 @@
-/* Import custom styles */
-@import url(/./config/custom.css);
-@import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
 
 :root {
-  --background-color: #003ba8 !important;
-  --text-color: white !important;
-  --accent-color: #4b87f7 !important;
+  color-scheme: dark;
+  --bg: #090b10;
+  --panel: #11151d;
+  --panel-hover: #191f2b;
+  --text: #f4f6fb;
+  --muted: #929bad;
+  --accent: #7c5cff;
+  --line: rgba(255,255,255,.08);
 }
 
-
-* {
-  font-family: ubuntu;
-  transition: all 0.3s ease;
-}
-/* General styles */
+* { box-sizing: border-box; }
+html { min-height: 100%; scroll-behavior: smooth; }
 body {
-  background-color: var(--background-color);
-  color: var(--text-color);
-  font-family: "ubuntu", sans-serif;
   margin: 0;
-  padding: 0;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+  user-select: auto;
 }
-
-/* Search input styles */
-#searchInput {
-  padding: 17px;
-  box-sizing: border-box;
-  margin-bottom: 20px;
-  width: 100%; /* Occupy full width */
-  max-width: 400px; /* Limit maximum width */
-  margin: 20px auto; /* Center horizontally */
-  border-radius: 10px;
-  border: none;
-  font-size: 24px;
-  user-select: none;
-  outline: none;
-  text-align: center;
-  transition: all 0.3s ease-in-out;
-}
-#searchInput:focus {
-border: 3px solid var(--accent-color);
-}
-
-/* Games container styles */
-#gamesContainer {
+a { color: inherit; text-decoration: none; }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  padding: 0 20px; /* Add padding to the sides */
-  box-sizing: border-box;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 16px clamp(18px, 5vw, 64px);
+  background: rgba(9,11,16,.92);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(16px);
 }
-
-/* Game card styles */
-.game {
-  margin: 10px;
-  
-  text-align: center;
-  flex: 1 0 200px; /* Flexbox item properties */
-  max-width: 200px; /* Limit maximum width */
-  display: inline-block;
-  margin: 10px;
-  transition: transform 0.3s ease;
-  border: 2px;
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: -.7px;
+  white-space: nowrap;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
   border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  font-size: 17px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.nav-links a {
+  padding: 9px 13px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: #c5cad5;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.nav-links a:hover {
+  color: white;
+  background: var(--panel-hover);
+  border-color: var(--line);
+}
+main { width: min(1180px, 92%); margin: 0 auto; }
+.hero {
+  padding: 62px 0 28px;
+  text-align: center;
+}
+.eyebrow {
+  margin: 0 0 12px;
+  color: #a99aff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+#title {
+  margin: 0;
+  font-size: clamp(34px, 6vw, 58px);
+  line-height: 1.05;
+  font-weight: 900;
+  letter-spacing: -2.5px;
+}
+#subtitle {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.search-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 16px 0 34px;
+}
+#searchInput {
+  width: min(620px, 100%);
+  padding: 16px 19px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  outline: none;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  transition: border-color .2s, box-shadow .2s;
+}
+#searchInput::placeholder { color: #778094; }
+#searchInput:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(124,92,255,.16);
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 17px;
+}
+.section-heading h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+}
+.section-heading span { color: var(--muted); font-size: 12px; }
+#gamesContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 16px;
+  padding: 0 0 55px;
+}
+.game {
+  min-width: 0;
+  overflow: hidden;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--panel);
+  text-align: left;
+  cursor: pointer;
+  transition: transform .18s ease, background .18s ease, border-color .18s ease;
 }
 .game:hover {
-  transform: scale(0.95); /* Scale up on hover */
-  border: 2px solid var(--accent-color);
-  
-  
+  transform: translateY(-4px);
+  background: var(--panel-hover);
+  border-color: rgba(124,92,255,.65);
 }
-/* Game image styles */
 .game img {
-  width: 100%; /* Occupy full width of container */
-  max-width: 100%; /* Ensure image does not exceed container width */
-  height: auto; /* Maintain aspect ratio */
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
   cursor: pointer;
-  width: 200px;
-  height: 200px;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
-
-/* Game description styles */
 .game p {
-  margin-top: 5px;
-  font-weight: 600;
-}
-
-/* Responsive adjustments */
-@media only screen and (max-width: 600px) {
-  .game {
-    flex-basis: calc(50% - 20px); /* Two games per row */
-  }
-}
-
-@media only screen and (max-width: 400px) {
-  .game {
-    flex-basis: calc(100% - 20px); /* Single game per row */
-  }
-}
-.center {
-  justify-content: center;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-}
-@media only screen and (max-width: 450px) {
-  #searchInput {
-    width: 200px;
-  }
+  overflow: hidden;
+  margin: 10px 2px 3px;
+  color: #e8eaf1;
+  font-size: 12px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .footer {
-  margin: 10px auto;
-  bottom: 0;
-  justify-content: center;
+  padding: 23px 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
   text-align: center;
-  align-items: center;
-
-
+  font-size: 12px;
 }
-.link {
-  color: var(--accent-color);
-  text-decoration: none;
+.footer .link { color: #a99aff; }
+@media (max-width: 680px) {
+  .site-header { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .nav-links { justify-content: flex-start; }
+  .hero { padding-top: 43px; }
+  #gamesContainer { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
 }
