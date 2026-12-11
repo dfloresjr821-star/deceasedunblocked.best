@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#607996">
-  <title>DECEASED</title>
+  <title>DECEASED | Games &amp; Apps</title>
   <link rel="stylesheet" href="config/main.css">
   <script src="config/main.js" type="module"></script>
 </head>
@@ -18,8 +18,8 @@
       <button id="settingsButton" type="button">⚙ SETTINGS</button>
     </nav>
     <div class="top-actions">
-      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord">🗨</a>
-      <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Profile">♟</a>
+      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord"><img class="mini-logo" src="https://www.google.com/s2/favicons?domain=discord.com&amp;sz=64" alt=""></a>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img class="mini-logo" src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" alt=""></a>
     </div>
     <div class="settings-panel" id="settingsPanel" hidden>
       <strong>Settings</strong>
@@ -31,34 +31,35 @@
   <main>
     <section class="hero">
       <h1 id="title">DECEASED</h1>
-      <p id="subtitle">Games, apps, and more</p>
+      <p id="subtitle">Games, apps, and creator tools</p>
       <form id="searchForm" class="search-wrap">
-        <input id="searchInput" type="text" placeholder="Search Google or Enter a Link" autocomplete="off" aria-label="Search Google or enter a link">
+        <input id="searchInput" type="text" placeholder="Search games or search the web..." autocomplete="off" aria-label="Search games or search the web">
+      <button class="search-submit" type="submit" aria-label="Search the web">Search</button>
       </form>
     </section>
 
     <section id="apps" class="apps-grid" aria-label="Apps">
-      <a class="app-tile dashboard" href="#games"><span class="app-icon">▤</span><b>Dashboard</b></a>
-      <a class="app-tile discord" href="https://discord.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">◉</span><b>Discord</b></a>
-      <a class="app-tile espn" href="https://www.espn.com" target="_blank" rel="noopener noreferrer"><b class="espn-word">ESPN</b></a>
-      <a class="app-tile freegpt" href="https://freegpt.ai" target="_blank" rel="noopener noreferrer"><span class="app-icon">🤖</span><b>FreeGPT</b></a>
-      <a class="app-tile github" href="https://github.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">●</span><b>GitHub</b></a>
-      <a class="app-tile google" href="https://www.google.com" target="_blank" rel="noopener noreferrer"><b class="google-word">Google</b></a>
-      <a class="app-tile nowgg" href="https://now.gg" target="_blank" rel="noopener noreferrer"><span class="app-icon">●</span><b>now.gg</b></a>
-      <a class="app-tile gmsmovies" href="https://gmsmovies.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">🍿</span><b>GMSMovies</b></a>
-      <a class="app-tile tiktok" href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">♪</span><b>TikTok</b></a>
-      <a class="app-tile twitch" href="https://www.twitch.tv" target="_blank" rel="noopener noreferrer"><b>twitch</b></a>
-      <a class="app-tile roblox" href="https://www.roblox.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">◇</span><b>Roblox</b></a>
-      <a class="app-tile minecraft" href="https://classic.minecraft.net" target="_blank" rel="noopener noreferrer"><span class="app-icon">▦</span><b>Minecraft Classic</b></a>
-      <a class="app-tile unitygames" href="https://itch.io/games/made-with-unity" target="_blank" rel="noopener noreferrer"><span class="app-icon">◈</span><b>Unity Games</b></a>
-      <a class="app-tile unityeditor" href="https://unity.com/download" target="_blank" rel="noopener noreferrer"><span class="app-icon">◉</span><b>Unity Editor</b></a>
-      <a class="app-tile robloxstudio" href="https://create.roblox.com/" target="_blank" rel="noopener noreferrer"><span class="app-icon">◇</span><b>Roblox Studio</b></a>
+      <a class="app-tile dashboard" href="#games"><span class="app-icon dashboard-mark">D</span><b>Dashboard</b></a>
+      <a class="app-tile discord" href="https://discord.com" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=discord.com&amp;sz=128" alt=""><b>Discord</b></a>
+      <a class="app-tile espn" href="https://www.espn.com" target="_blank" rel="noopener noreferrer"><img class="app-logo app-logo-large" src="https://www.google.com/s2/favicons?domain=espn.com&amp;sz=128" alt=""><b>ESPN</b></a>
+      <a class="app-tile freegpt" href="https://freegpt.ai" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=freegpt.ai&amp;sz=128" alt=""><b>FreeGPT</b></a>
+      <a class="app-tile github" href="https://github.com" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=128" alt=""><b>GitHub</b></a>
+      <a class="app-tile google" href="https://www.google.com" target="_blank" rel="noopener noreferrer"><img class="app-logo app-logo-large" src="https://www.google.com/s2/favicons?domain=google.com&amp;sz=128" alt=""><b>Google</b></a>
+      <a class="app-tile nowgg" href="https://now.gg" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=now.gg&amp;sz=128" alt=""><b>now.gg</b></a>
+      <a class="app-tile gmsmovies" href="https://gmsmovies.com" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=gmsmovies.com&amp;sz=128" alt=""><b>GMSMovies</b></a>
+      <a class="app-tile tiktok" href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=tiktok.com&amp;sz=128" alt=""><b>TikTok</b></a>
+      <a class="app-tile twitch" href="https://www.twitch.tv" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=twitch.tv&amp;sz=128" alt=""><b>twitch</b></a>
+      <a class="app-tile roblox" href="https://www.roblox.com" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=roblox.com&amp;sz=128" alt=""><b>Roblox</b></a>
+      <a class="app-tile minecraft" href="https://classic.minecraft.net" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=minecraft.net&amp;sz=128" alt=""><b>Minecraft Classic</b></a>
+      <a class="app-tile unitygames" href="https://itch.io/games/made-with-unity" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=itch.io&amp;sz=128" alt=""><b>Unity Games</b></a>
+      <a class="app-tile unityeditor" href="https://unity.com/download" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=unity.com&amp;sz=128" alt=""><b>Unity Editor</b></a>
+      <a class="app-tile robloxstudio" href="https://create.roblox.com/" target="_blank" rel="noopener noreferrer"><img class="app-logo" src="https://www.google.com/s2/favicons?domain=create.roblox.com&amp;sz=128" alt=""><b>Roblox Studio</b></a>
     </section>
 
     <section id="media" class="bottom-links" aria-label="Media and community links">
-      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord">◉</a>
-      <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
-      <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">●</a>
+      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord"><img class="mini-logo" src="https://www.google.com/s2/favicons?domain=discord.com&amp;sz=64" alt=""></a>
+      <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img class="mini-logo" src="https://www.google.com/s2/favicons?domain=youtube.com&amp;sz=64" alt=""></a>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img class="mini-logo" src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" alt=""></a>
       <a href="#settingsButton" aria-label="Settings">⬡</a>
     </section>
 
@@ -77,9 +78,10 @@
         <h2>🎮 Games</h2>
         <span id="gameCount">Loading games…</span>
       </div>
-      <div id="gamesContainer" class="games-grid"></div>
+      <div id="gamesContainer" class="games-grid" aria-live="polite"></div>
+      <p class="source-note">Extra browser games from <a href="https://github.com/sausi-7/games" target="_blank" rel="noopener noreferrer">Games Hub</a>. They open on their original site.</p>
     </section>
   </main>
-  <footer>DECEASED · Games and apps hub</footer>
+  <footer>DECEASED · Games, apps, and creator tools</footer>
 </body>
 </html>
