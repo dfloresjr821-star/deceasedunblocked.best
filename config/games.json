@@ -1756,5 +1756,901 @@
     "image": "zomb.png",
     "url": "zombs-royale",
     "new": false
+  },
+  {
+    "name": "6 Octagons",
+    "image": "",
+    "url": "6oct",
+    "externalUrl": "https://sausi-7.github.io/games/#play=6oct",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Rock Paper Scissors",
+    "image": "",
+    "url": "rock-paper-scissors",
+    "externalUrl": "https://sausi-7.github.io/games/#play=rock-paper-scissors",
+    "category": "board",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Sudoku",
+    "image": "",
+    "url": "sudoku",
+    "externalUrl": "https://sausi-7.github.io/games/#play=sudoku",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Abhita",
+    "image": "",
+    "url": "abhita",
+    "externalUrl": "https://sausi-7.github.io/games/#play=abhita",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Anti-Gravity",
+    "image": "",
+    "url": "antigravity",
+    "externalUrl": "https://sausi-7.github.io/games/#play=antigravity",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Balance Stack",
+    "image": "",
+    "url": "balance-stack",
+    "externalUrl": "https://sausi-7.github.io/games/#play=balance-stack",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Basketball",
+    "image": "",
+    "url": "basketball",
+    "externalUrl": "https://sausi-7.github.io/games/#play=basketball",
+    "category": "sports",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Boom Dots",
+    "image": "",
+    "url": "boom-dots",
+    "externalUrl": "https://sausi-7.github.io/games/#play=boom-dots",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Bowling",
+    "image": "",
+    "url": "bowling",
+    "externalUrl": "https://sausi-7.github.io/games/#play=bowling",
+    "category": "sports",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Breakoid",
+    "image": "",
+    "url": "breakoid",
+    "externalUrl": "https://sausi-7.github.io/games/#play=breakoid",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Bubble Pop",
+    "image": "",
+    "url": "bubble-pop",
+    "externalUrl": "https://sausi-7.github.io/games/#play=bubble-pop",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Bug Smasher",
+    "image": "",
+    "url": "bug-smasher",
+    "externalUrl": "https://sausi-7.github.io/games/#play=bug-smasher",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Buttermilk",
+    "image": "",
+    "url": "buttermilk",
+    "externalUrl": "https://sausi-7.github.io/games/#play=buttermilk",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Candy Crush",
+    "image": "",
+    "url": "candy-crush",
+    "externalUrl": "https://sausi-7.github.io/games/#play=candy-crush",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Candy Crusher",
+    "image": "",
+    "url": "candy-crusher",
+    "externalUrl": "https://sausi-7.github.io/games/#play=candy-crusher",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Cargo Stack",
+    "image": "",
+    "url": "cargo-stack",
+    "externalUrl": "https://sausi-7.github.io/games/#play=cargo-stack",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Car Race",
+    "image": "",
+    "url": "car-race",
+    "externalUrl": "https://sausi-7.github.io/games/#play=car-race",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Carrom",
+    "image": "",
+    "url": "carrom",
+    "externalUrl": "https://sausi-7.github.io/games/#play=carrom",
+    "category": "board",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Chess",
+    "image": "",
+    "url": "chess",
+    "externalUrl": "https://sausi-7.github.io/games/#play=chess",
+    "category": "board",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Circle Path",
+    "image": "",
+    "url": "circle-path",
+    "externalUrl": "https://sausi-7.github.io/games/#play=circle-path",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Circuit Bulb",
+    "image": "",
+    "url": "circuit-bulb",
+    "externalUrl": "https://sausi-7.github.io/games/#play=circuit-bulb",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Catch Me If You Can",
+    "image": "",
+    "url": "catch-me-if-you-can",
+    "externalUrl": "https://sausi-7.github.io/games/#play=catch-me-if-you-can",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Collector",
+    "image": "",
+    "url": "collector",
+    "externalUrl": "https://sausi-7.github.io/games/#play=collector",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Color Dash",
+    "image": "",
+    "url": "color-dash",
+    "externalUrl": "https://sausi-7.github.io/games/#play=color-dash",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Colour Pour",
+    "image": "",
+    "url": "colour-pour",
+    "externalUrl": "https://sausi-7.github.io/games/#play=colour-pour",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Connected",
+    "image": "",
+    "url": "connected",
+    "externalUrl": "https://sausi-7.github.io/games/#play=connected",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Cooking",
+    "image": "",
+    "url": "cooking",
+    "externalUrl": "https://sausi-7.github.io/games/#play=cooking",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Cool Platformer",
+    "image": "",
+    "url": "cool-platformer",
+    "externalUrl": "https://sausi-7.github.io/games/#play=cool-platformer",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Cosmic Cleaner",
+    "image": "",
+    "url": "cosmic-cleaner",
+    "externalUrl": "https://sausi-7.github.io/games/#play=cosmic-cleaner",
+    "category": "3d",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Cricket 1-2-3",
+    "image": "",
+    "url": "cricket-123",
+    "externalUrl": "https://sausi-7.github.io/games/#play=cricket-123",
+    "category": "sports",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Crowd Control",
+    "image": "",
+    "url": "crowd-control",
+    "externalUrl": "https://sausi-7.github.io/games/#play=crowd-control",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Curve Snake",
+    "image": "",
+    "url": "curve-snake",
+    "externalUrl": "https://sausi-7.github.io/games/#play=curve-snake",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Cut the Rope",
+    "image": "",
+    "url": "cut-rope",
+    "externalUrl": "https://sausi-7.github.io/games/#play=cut-rope",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Demon",
+    "image": "",
+    "url": "demon",
+    "externalUrl": "https://sausi-7.github.io/games/#play=demon",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Devil King",
+    "image": "",
+    "url": "devil-king",
+    "externalUrl": "https://sausi-7.github.io/games/#play=devil-king",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Dodge Enemy",
+    "image": "",
+    "url": "dodge-enemy",
+    "externalUrl": "https://sausi-7.github.io/games/#play=dodge-enemy",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Dodge Master",
+    "image": "",
+    "url": "dodge-master",
+    "externalUrl": "https://sausi-7.github.io/games/#play=dodge-master",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Dream Weaver",
+    "image": "",
+    "url": "dream-weaver",
+    "externalUrl": "https://sausi-7.github.io/games/#play=dream-weaver",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Ellars",
+    "image": "",
+    "url": "ellars",
+    "externalUrl": "https://sausi-7.github.io/games/#play=ellars",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Endless Mafia",
+    "image": "",
+    "url": "endless-mafia",
+    "externalUrl": "https://sausi-7.github.io/games/#play=endless-mafia",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Endless Runner",
+    "image": "",
+    "url": "endless-runner",
+    "externalUrl": "https://sausi-7.github.io/games/#play=endless-runner",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Flappy",
+    "image": "",
+    "url": "flappy",
+    "externalUrl": "https://sausi-7.github.io/games/#play=flappy",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Flip Jump",
+    "image": "",
+    "url": "flip-jump",
+    "externalUrl": "https://sausi-7.github.io/games/#play=flip-jump",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Fly Monkey",
+    "image": "",
+    "url": "fly-monkey",
+    "externalUrl": "https://sausi-7.github.io/games/#play=fly-monkey",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Football",
+    "image": "",
+    "url": "football",
+    "externalUrl": "https://sausi-7.github.io/games/#play=football",
+    "category": "sports",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Forest Runner",
+    "image": "",
+    "url": "forest-runner",
+    "externalUrl": "https://sausi-7.github.io/games/#play=forest-runner",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Four Dots",
+    "image": "",
+    "url": "four-dots",
+    "externalUrl": "https://sausi-7.github.io/games/#play=four-dots",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Fruit Basket",
+    "image": "",
+    "url": "fruit-basket",
+    "externalUrl": "https://sausi-7.github.io/games/#play=fruit-basket",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Fruit Cosmics",
+    "image": "",
+    "url": "fruit-cosmics",
+    "externalUrl": "https://sausi-7.github.io/games/#play=fruit-cosmics",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Fruit Merge",
+    "image": "",
+    "url": "fruit-merge",
+    "externalUrl": "https://sausi-7.github.io/games/#play=fruit-merge",
+    "category": "casual",
+    "source": "Games Hub"
+  },
+  {
+    "name": "LumaBounce",
+    "image": "",
+    "url": "luma-bounce",
+    "externalUrl": "https://sausi-7.github.io/games/#play=luma-bounce",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Glass Step",
+    "image": "",
+    "url": "glass-step",
+    "externalUrl": "https://sausi-7.github.io/games/#play=glass-step",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Hex Puzzle",
+    "image": "",
+    "url": "hex-puzzle",
+    "externalUrl": "https://sausi-7.github.io/games/#play=hex-puzzle",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Hungry Player",
+    "image": "",
+    "url": "hungry-player",
+    "externalUrl": "https://sausi-7.github.io/games/#play=hungry-player",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Jump Dot",
+    "image": "",
+    "url": "jump-dot",
+    "externalUrl": "https://sausi-7.github.io/games/#play=jump-dot",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Kaiju Krush",
+    "image": "",
+    "url": "kaiju-krush",
+    "externalUrl": "https://sausi-7.github.io/games/#play=kaiju-krush",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Laser Bounce",
+    "image": "",
+    "url": "laser-bounce",
+    "externalUrl": "https://sausi-7.github.io/games/#play=laser-bounce",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Link",
+    "image": "",
+    "url": "link",
+    "externalUrl": "https://sausi-7.github.io/games/#play=link",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Ludo",
+    "image": "",
+    "url": "ludo",
+    "externalUrl": "https://sausi-7.github.io/games/#play=ludo",
+    "category": "board",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Mario-Like",
+    "image": "",
+    "url": "mario",
+    "externalUrl": "https://sausi-7.github.io/games/#play=mario",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Math Quest",
+    "image": "",
+    "url": "math-quest",
+    "externalUrl": "https://sausi-7.github.io/games/#play=math-quest",
+    "category": "word-quiz",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Memory",
+    "image": "",
+    "url": "memory",
+    "externalUrl": "https://sausi-7.github.io/games/#play=memory",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Memory Cards",
+    "image": "",
+    "url": "memory-cards",
+    "externalUrl": "https://sausi-7.github.io/games/#play=memory-cards",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Number Merge",
+    "image": "",
+    "url": "number-merge",
+    "externalUrl": "https://sausi-7.github.io/games/#play=number-merge",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "One Car",
+    "image": "",
+    "url": "one-car",
+    "externalUrl": "https://sausi-7.github.io/games/#play=one-car",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Orbital Outpost",
+    "image": "",
+    "url": "orbital-outpost",
+    "externalUrl": "https://sausi-7.github.io/games/#play=orbital-outpost",
+    "category": "3d",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Pac-Man",
+    "image": "",
+    "url": "pacman",
+    "externalUrl": "https://sausi-7.github.io/games/#play=pacman",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Pairing",
+    "image": "",
+    "url": "pairing",
+    "externalUrl": "https://sausi-7.github.io/games/#play=pairing",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Parkour",
+    "image": "",
+    "url": "parkour",
+    "externalUrl": "https://sausi-7.github.io/games/#play=parkour",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Pathfinder",
+    "image": "",
+    "url": "pathfinder",
+    "externalUrl": "https://sausi-7.github.io/games/#play=pathfinder",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Perfect Square",
+    "image": "",
+    "url": "perfect-square",
+    "externalUrl": "https://sausi-7.github.io/games/#play=perfect-square",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Pirates",
+    "image": "",
+    "url": "pirates",
+    "externalUrl": "https://sausi-7.github.io/games/#play=pirates",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Planet Visitor",
+    "image": "",
+    "url": "planet-visitor",
+    "externalUrl": "https://sausi-7.github.io/games/#play=planet-visitor",
+    "category": "3d",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Quiz",
+    "image": "",
+    "url": "quiz",
+    "externalUrl": "https://sausi-7.github.io/games/#play=quiz",
+    "category": "word-quiz",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Red Light, Green Light",
+    "image": "",
+    "url": "red-light-green-light",
+    "externalUrl": "https://sausi-7.github.io/games/#play=red-light-green-light",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Road Cross",
+    "image": "",
+    "url": "road-cross",
+    "externalUrl": "https://sausi-7.github.io/games/#play=road-cross",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Road Fighter",
+    "image": "",
+    "url": "road-fighter",
+    "externalUrl": "https://sausi-7.github.io/games/#play=road-fighter",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Screw Master",
+    "image": "",
+    "url": "screw-master",
+    "externalUrl": "https://sausi-7.github.io/games/#play=screw-master",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Shadow Runner",
+    "image": "",
+    "url": "shadow-runner",
+    "externalUrl": "https://sausi-7.github.io/games/#play=shadow-runner",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Shape Collector",
+    "image": "",
+    "url": "shape-collector",
+    "externalUrl": "https://sausi-7.github.io/games/#play=shape-collector",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Shape Fitter",
+    "image": "",
+    "url": "shape-fitter",
+    "externalUrl": "https://sausi-7.github.io/games/#play=shape-fitter",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Signal Circuit",
+    "image": "",
+    "url": "signal-circuit",
+    "externalUrl": "https://sausi-7.github.io/games/#play=signal-circuit",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Sky High",
+    "image": "",
+    "url": "sky-high",
+    "externalUrl": "https://sausi-7.github.io/games/#play=sky-high",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Slide Puzzle",
+    "image": "",
+    "url": "slide-puzzle",
+    "externalUrl": "https://sausi-7.github.io/games/#play=slide-puzzle",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Snake",
+    "image": "",
+    "url": "snake",
+    "externalUrl": "https://sausi-7.github.io/games/#play=snake",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Snake & Ladder",
+    "image": "",
+    "url": "snake-and-ladder",
+    "externalUrl": "https://sausi-7.github.io/games/#play=snake-and-ladder",
+    "category": "board",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Spaceman",
+    "image": "",
+    "url": "spaceman",
+    "externalUrl": "https://sausi-7.github.io/games/#play=spaceman",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Space Waves",
+    "image": "",
+    "url": "space-waves",
+    "externalUrl": "https://sausi-7.github.io/games/#play=space-waves",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Square One",
+    "image": "",
+    "url": "square-one",
+    "externalUrl": "https://sausi-7.github.io/games/#play=square-one",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Stack Tower",
+    "image": "",
+    "url": "stack-tower",
+    "externalUrl": "https://sausi-7.github.io/games/#play=stack-tower",
+    "category": "3d",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Stick Game",
+    "image": "",
+    "url": "stick-game",
+    "externalUrl": "https://sausi-7.github.io/games/#play=stick-game",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Stick Toss",
+    "image": "",
+    "url": "stick-toss",
+    "externalUrl": "https://sausi-7.github.io/games/#play=stick-toss",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Straight Rush",
+    "image": "",
+    "url": "straight-rush",
+    "externalUrl": "https://sausi-7.github.io/games/#play=straight-rush",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Survival Run",
+    "image": "",
+    "url": "survival-run",
+    "externalUrl": "https://sausi-7.github.io/games/#play=survival-run",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Table Tennis",
+    "image": "",
+    "url": "table-tennis",
+    "externalUrl": "https://sausi-7.github.io/games/#play=table-tennis",
+    "category": "sports",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Tap Target",
+    "image": "",
+    "url": "tap-target",
+    "externalUrl": "https://sausi-7.github.io/games/#play=tap-target",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Tetris",
+    "image": "",
+    "url": "tetris",
+    "externalUrl": "https://sausi-7.github.io/games/#play=tetris",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "That Level Again — 1",
+    "image": "",
+    "url": "that-level-again-1",
+    "externalUrl": "https://sausi-7.github.io/games/#play=that-level-again-1",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "That Level Again — 2",
+    "image": "",
+    "url": "that-level-again-2",
+    "externalUrl": "https://sausi-7.github.io/games/#play=that-level-again-2",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "That Level Again — 3",
+    "image": "",
+    "url": "that-level-again-3",
+    "externalUrl": "https://sausi-7.github.io/games/#play=that-level-again-3",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "That Level Again — 4",
+    "image": "",
+    "url": "that-level-again-4",
+    "externalUrl": "https://sausi-7.github.io/games/#play=that-level-again-4",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "That Level Again — 5",
+    "image": "",
+    "url": "that-level-again-5",
+    "externalUrl": "https://sausi-7.github.io/games/#play=that-level-again-5",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Tic-Tac-Toe",
+    "image": "",
+    "url": "tic-tac-toe",
+    "externalUrl": "https://sausi-7.github.io/games/#play=tic-tac-toe",
+    "category": "board",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Tile Tap",
+    "image": "",
+    "url": "tile-tap",
+    "externalUrl": "https://sausi-7.github.io/games/#play=tile-tap",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Two Cars",
+    "image": "",
+    "url": "two-cars",
+    "externalUrl": "https://sausi-7.github.io/games/#play=two-cars",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Two Cars AI",
+    "image": "",
+    "url": "two-cars-ai",
+    "externalUrl": "https://sausi-7.github.io/games/#play=two-cars-ai",
+    "category": "racing",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Unruly",
+    "image": "",
+    "url": "unruly",
+    "externalUrl": "https://sausi-7.github.io/games/#play=unruly",
+    "category": "puzzle",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Whack-a-Bug",
+    "image": "",
+    "url": "whack-a-bug",
+    "externalUrl": "https://sausi-7.github.io/games/#play=whack-a-bug",
+    "category": "arcade",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Wordlee",
+    "image": "",
+    "url": "wordle",
+    "externalUrl": "https://sausi-7.github.io/games/#play=wordle",
+    "category": "word-quiz",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Words of Wonder",
+    "image": "",
+    "url": "words-of-wonder",
+    "externalUrl": "https://sausi-7.github.io/games/#play=words-of-wonder",
+    "category": "word-quiz",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Level Devil",
+    "image": "",
+    "url": "level-devil",
+    "externalUrl": "https://sausi-7.github.io/games/#play=level-devil",
+    "category": "platformer",
+    "source": "Games Hub"
+  },
+  {
+    "name": "Line Trap",
+    "image": "",
+    "url": "line-trap",
+    "externalUrl": "https://sausi-7.github.io/games/#play=line-trap",
+    "category": "puzzle",
+    "source": "Games Hub"
   }
 ]
