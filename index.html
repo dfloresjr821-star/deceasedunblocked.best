@@ -1,48 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090b10" />
-    <title>Deceased</title>
-    <link rel="stylesheet" href="config/main.css" />
-    <script src="config/main.js" type="module"></script>
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="./" aria-label="Deceased home">
-        <span class="brand-mark">D</span>
-        <span>DECEASED</span>
-      </a>
-      <nav class="nav-links" aria-label="Quick links">
-        <a href="./">Home</a>
-        <a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a>
-        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#607996">
+  <title>DECEASED</title>
+  <link rel="stylesheet" href="config/main.css">
+  <script src="config/main.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">DECEASED</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#games">🎮 GAMES</a>
+      <a href="#apps">▣ APPS</a>
+      <a href="#media">▣ MEDIA</a>
+      <button id="settingsButton" type="button">⚙ SETTINGS</button>
+    </nav>
+    <div class="top-actions">
+      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord">🗨</a>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Profile">♟</a>
+    </div>
+    <div class="settings-panel" id="settingsPanel" hidden>
+      <strong>Settings</strong>
+      <label><input type="checkbox" id="compactToggle"> Compact game cards</label>
+      <label><input type="checkbox" id="dimToggle"> Dim background</label>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero">
-        <p class="eyebrow">Your games. One place.</p>
-        <h1 id="title">DECEASED</h1>
-        <p id="subtitle">Pick a game and jump in.</p>
-      </section>
+  <main>
+    <section class="hero">
+      <h1 id="title">DECEASED</h1>
+      <p id="subtitle">Games, apps, and more</p>
+      <form id="searchForm" class="search-wrap">
+        <input id="searchInput" type="text" placeholder="Search Google or Enter a Link" autocomplete="off" aria-label="Search Google or enter a link">
+      </form>
+    </section>
 
-      <div class="search-wrap">
-        <input type="text" id="searchInput" placeholder="Search games..." autocomplete="off" />
-      </div>
+    <section id="apps" class="apps-grid" aria-label="Apps">
+      <a class="app-tile dashboard" href="#games"><span class="app-icon">▤</span><b>Dashboard</b></a>
+      <a class="app-tile discord" href="https://discord.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">◉</span><b>Discord</b></a>
+      <a class="app-tile espn" href="https://www.espn.com" target="_blank" rel="noopener noreferrer"><b class="espn-word">ESPN</b></a>
+      <a class="app-tile freegpt" href="https://freegpt.ai" target="_blank" rel="noopener noreferrer"><span class="app-icon">🤖</span><b>FreeGPT</b></a>
+      <a class="app-tile github" href="https://github.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">●</span><b>GitHub</b></a>
+      <a class="app-tile google" href="https://www.google.com" target="_blank" rel="noopener noreferrer"><b class="google-word">Google</b></a>
+      <a class="app-tile nowgg" href="https://now.gg" target="_blank" rel="noopener noreferrer"><span class="app-icon">●</span><b>now.gg</b></a>
+      <a class="app-tile gmsmovies" href="https://gmsmovies.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">🍿</span><b>GMSMovies</b></a>
+      <a class="app-tile tiktok" href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">♪</span><b>TikTok</b></a>
+      <a class="app-tile twitch" href="https://www.twitch.tv" target="_blank" rel="noopener noreferrer"><b>twitch</b></a>
+      <a class="app-tile roblox" href="https://www.roblox.com" target="_blank" rel="noopener noreferrer"><span class="app-icon">◇</span><b>Roblox</b></a>
+      <a class="app-tile minecraft" href="https://classic.minecraft.net" target="_blank" rel="noopener noreferrer"><span class="app-icon">▦</span><b>Minecraft Classic</b></a>
+    </section>
 
+    <section id="media" class="bottom-links" aria-label="Media and community links">
+      <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord">◉</a>
+      <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">●</a>
+      <a href="#settingsButton" aria-label="Settings">⬡</a>
+    </section>
+
+    <section id="games" class="games-section">
       <div class="section-heading">
-        <h2>Explore games</h2>
-        <span>Find something to play</span>
+        <h2>🎮 Games</h2>
+        <span id="gameCount">Loading games…</span>
       </div>
-      <div id="gamesContainer"></div>
-    </main>
-
-    <footer class="footer">
-      Deceased • A place to play
-    </footer>
-  </body>
+      <div id="gamesContainer" class="games-grid"></div>
+    </section>
+  </main>
+  <footer>DECEASED · Games and apps hub</footer>
+</body>
 </html>
