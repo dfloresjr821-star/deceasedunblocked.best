@@ -1,72 +1,77 @@
-// This changes the title of your site
-
-var sitename = "native."; // Change this to change the name of your website.
-var subtext = "v1.2"; // set the subtext
-
-// more settings in main.css
-
-
-
-// END CONFIG
-// DO NOT MODIFY IF YOU DO NOT KNOW WHAT YOUR DOING!
-
 import "./custom.js";
 
-var serverUrl1 = "https://gms.parcoil.com";
-var currentPageTitle = document.title;
-document.title = `${currentPageTitle} | ${sitename}`;
-let gamesData = []; 
+const sitename = "DECEASED";
+const gamesContainer = document.getElementById("gamesContainer");
+const searchInput = document.getElementById("searchInput");
+const gameCount = document.getElementById("gameCount");
+const serverUrl = "https://gms.parcoil.com";
+let gamesData = [];
 
-function displayFilteredGames(filteredGames) {
-  const gamesContainer = document.getElementById("gamesContainer");
-  gamesContainer.innerHTML = ""; 
+document.title = sitename;
+document.getElementById("title").textContent = sitename;
 
-  filteredGames.forEach((game) => {
-    const gameDiv = document.createElement("div");
-    gameDiv.classList.add("game");
-
-    const gameImage = document.createElement("img");
-    gameImage.src = `${serverUrl1}/${game.url}/${game.image}`;
-    gameImage.alt = game.name;
-    gameImage.onclick = () => {
-      window.location.href = `play.html?gameurl=${game.url}/`;
-    };
-
-    const gameName = document.createElement("p");
-    gameName.textContent = game.name;
-
-    gameDiv.appendChild(gameImage);
-    gameDiv.appendChild(gameName);
-    gamesContainer.appendChild(gameDiv);
+function displayGames(list) {
+  gamesContainer.innerHTML = "";
+  list.forEach((game) => {
+    const card = document.createElement("article");
+    card.className = "game";
+    const image = document.createElement("img");
+    image.src = `${serverUrl}/${game.url}/${game.image}`;
+    image.alt = game.name;
+    image.loading = "lazy";
+    image.onerror = () => { image.style.visibility = "hidden"; };
+    const name = document.createElement("p");
+    name.textContent = game.name;
+    card.append(image, name);
+    card.addEventListener("click", () => {
+      window.location.href = `play.html?gameurl=${encodeURIComponent(game.url + "/")}`;
+    });
+    gamesContainer.appendChild(card);
   });
+  gameCount.textContent = `${gamesData.length} games in the library`;
 }
 
+searchInput.addEventListener("input", () => {
+  const query = searchInput.value.trim().toLowerCase();
+  displayGames(gamesData.filter(game => game.name.toLowerCase().includes(query)));
+});
 
-function handleSearchInput() {
-  const searchInputValue = document
-    .getElementById("searchInput")
-    .value.toLowerCase();
-  const filteredGames = gamesData.filter((game) =>
-    game.name.toLowerCase().includes(searchInputValue)
-  );
-  displayFilteredGames(filteredGames);
-}
+document.getElementById("searchForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const query = searchInput.value.trim();
+  if (!query) return;
+  if (/^(https?:\/\/|www\.)/i.test(query)) {
+    window.open(query.startsWith("www.") ? `https://${query}` : query, "_blank", "noopener,noreferrer");
+  } else if (/^[\w.-]+\.[a-z]{2,}([/:?#].*)?$/i.test(query)) {
+    window.open(`https://${query}`, "_blank", "noopener,noreferrer");
+  } else {
+    window.open(`https://www.google.com/search?q=${encodeURIComponent(query)}`, "_blank", "noopener,noreferrer");
+  }
+});
 
+const settingsButton = document.getElementById("settingsButton");
+const settingsPanel = document.getElementById("settingsPanel");
+settingsButton.addEventListener("click", () => {
+  settingsPanel.hidden = !settingsPanel.hidden;
+});
+document.getElementById("compactToggle").addEventListener("change", event => {
+  document.body.classList.toggle("compact", event.target.checked);
+});
+document.getElementById("dimToggle").addEventListener("change", event => {
+  document.body.classList.toggle("dimmed", event.target.checked);
+});
 
-fetch("./config/games.json") 
-  .then((response) => response.json())
-  .then((data) => {
-    gamesData = data;
-    displayFilteredGames(data); 
+fetch("./config/games.json")
+  .then(response => {
+    if (!response.ok) throw new Error("Could not load games list");
+    return response.json();
   })
-  .catch((error) => console.error("Error fetching games:", error));
-
-
-document
-  .getElementById("searchInput")
-  .addEventListener("input", handleSearchInput);
-
-document.getElementById("title").innerHTML = `${sitename}`;
-
-document.getElementById("subtitle").innerHTML = `${subtext}`
-
+  .then(data => {
+    gamesData = Array.isArray(data) ? data : [];
+    document.getElementById("subtitle").textContent = `${gamesData.length}+ games and apps`;
+    displayGames(gamesData);
+  })
+  .catch(error => {
+    console.error("Error loading games:", error);
+    gameCount.textContent = "Games could not be loaded";
+  });
